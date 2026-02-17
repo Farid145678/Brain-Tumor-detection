@@ -1,0 +1,117 @@
+# ========================
+# Python
+# ========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# ========================
+# Jupyter Notebook
+# ========================
+
+.ipynb_checkpoints/
+
+# ========================
+# Deep Learning / Data
+# ========================
+
+# Dataset folders (large image files)
+data/
+datasets/
+Training/
+Testing/
+categorical_train/
+categorical_test/
+
+# Model weights and checkpoints
+*.h5
+*.hdf5
+*.keras
+*.pkl
+*.pth
+*.pt
+*.ckpt
+*.weights
+checkpoints/
+saved_models/
+models/
+
+# Training logs
+logs/
+runs/
+tensorboard/
+
+# ========================
+# IDE / Editor
+# ========================
+
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# ========================
+# OS Files
+# ========================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# ========================
+# Misc
+# ========================
+
+# Environment variables
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
